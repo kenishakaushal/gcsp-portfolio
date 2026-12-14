@@ -1,5 +1,5 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { User, Award, Mic, Video } from "lucide-react";
+import { User, Award, Mic, Video, Globe, ExternalLink } from "lucide-react";
 import { ClickableImage } from "./ClickableImage";
 import myPicture from "@/assets/my_picture.jpg";
 import studentLeader from "@/assets/studentleader.jpeg";
@@ -9,6 +9,10 @@ import gcspHeadshot2026 from "@/assets/gcsp_headshot_2026.jpg.asset.json";
 import gcspGoudaNight2026 from "@/assets/gcsp_gouda_night_2026.jpg.asset.json";
 import gcspTabling2026 from "@/assets/gcsp_tabling_2026.jpg.asset.json";
 import gcspEventPresenting2026 from "@/assets/gcsp_event_presenting_2026.jpg.asset.json";
+import gcspRomePoster from "@/assets/gcsp_rome_poster.png.asset.json";
+import gcspRomePosterFull from "@/assets/gcsp_rome_poster_full.png.asset.json";
+import gcspRomeSession from "@/assets/gcsp_rome_session.png.asset.json";
+import gcspRomeGroup from "@/assets/gcsp_rome_group.png.asset.json";
 
 export function AboutSection() {
   return (
@@ -287,6 +291,132 @@ export function AboutSection() {
                       src={storySlam2} 
                       alt="GCSP StorySlam event presentation" 
                       className="w-full rounded-lg shadow-lg object-cover"
+                    />
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+
+            {/* GCSP Annual Conference Card */}
+            <Card className="border-2 border-[hsl(var(--primary)/0.2)] hover:border-[hsl(var(--primary)/0.4)] transition-all duration-300 hover:shadow-lg">
+              <CardHeader>
+                <div className="flex items-start gap-4">
+                  <div className="p-3 rounded-lg bg-[hsl(var(--primary)/0.1)]">
+                    <Globe className="h-6 w-6 text-[hsl(var(--primary))]" />
+                  </div>
+                  <div className="flex-1">
+                    <CardTitle className="text-2xl mb-2">
+                      GCSP Annual Conference
+                    </CardTitle>
+                    <CardDescription className="text-base">
+                      Rome, Italy · February 13–16, 2026
+                    </CardDescription>
+                  </div>
+                </div>
+              </CardHeader>
+              <CardContent className="space-y-4">
+                <p className="text-foreground leading-relaxed">
+                  From February 13–16, 2026, I had the privilege of representing Arizona State University at
+                  the Grand Challenges Scholars Program (GCSP) Annual Conference at Sapienza Università di Roma
+                  in Rome, Italy. The experience brought together students, faculty, and academic leaders from
+                  different universities and backgrounds, creating an opportunity to exchange ideas, learn from
+                  diverse perspectives, and reflect on the role of engineering in addressing some of the
+                  world's most pressing challenges.
+                </p>
+
+                <p className="text-foreground leading-relaxed">
+                  The phrase <em>"All roads lead to Rome"</em> became a meaningful reflection of my experience
+                  throughout the conference. Beyond its connection to the city itself, it represented how
+                  individual academic and professional journeys are connected to something much larger: our
+                  universities, mentors, families, and, ultimately, the communities we aim to serve.
+                </p>
+
+                <p className="text-foreground leading-relaxed">
+                  One of my biggest takeaways came from <strong>Yannis Yortsos' session</strong>, which
+                  emphasized the growing importance of artificial intelligence and machine learning across
+                  engineering disciplines. Regardless of specialization, engineers increasingly need to
+                  understand the foundations of AI, including machine learning, neural networks, and
+                  reinforcement learning. As a Computer Science student, this reinforced the importance of
+                  looking beyond technical implementation and understanding the broader implications of the
+                  technologies we build.
+                </p>
+
+                <p className="text-foreground leading-relaxed">
+                  Building on my involvement with the <strong>ASU Mesh Labs Ethical AI Guild</strong>, I was
+                  particularly interested in conversations surrounding AI ethics, accountability, and long-term
+                  societal impact. The discussions reinforced an important principle: technological innovation
+                  must be accompanied by responsibility, transparency, and consideration of its consequences.
+                </p>
+
+                <p className="text-foreground leading-relaxed">
+                  Another idea that particularly resonated with me was the shift from human-centered design
+                  toward <strong>equity-focused, community-centered design</strong>. This perspective challenged
+                  me to think beyond designing solutions for individual users and instead consider how
+                  technology and engineering can intentionally prioritize underserved communities, promote
+                  accessibility, and advance fairness and inclusion.
+                </p>
+
+                <p className="text-foreground leading-relaxed">
+                  The conference also provided opportunities to learn from and connect with individuals whose
+                  academic journeys and perspectives broadened my understanding of interdisciplinary
+                  collaboration. I particularly appreciated my conversations with{" "}
+                  <strong>Bindiganavale Ramakrishna</strong> about his academic journey and the opportunity to
+                  learn from <strong>Andrea Micangeli</strong> and his vision for the program.
+                </p>
+
+                <p className="text-foreground leading-relaxed">
+                  Beyond the conference sessions, exploring Rome sparked early ideas for potential projects at
+                  the intersection of technology, culture, and accessibility. Although these ideas were still in
+                  their early stages, the experience encouraged me to think about how technology can connect
+                  disciplines and address challenges that extend beyond traditional engineering boundaries.
+                </p>
+
+                <p className="text-foreground leading-relaxed">
+                  I am incredibly grateful to the <strong>Grand Challenges Scholars Program at Arizona State
+                  University</strong>, Professor <strong>Amy Trowbridge</strong>, Professor{" "}
+                  <strong>Haolin Zhu</strong>, my mentors, faculty, and my parents for making this opportunity
+                  possible. Representing ASU on an international platform was a meaningful milestone in my
+                  academic journey.
+                </p>
+
+                <p className="text-foreground leading-relaxed">
+                  Ultimately, this experience reinforced the value of interdisciplinary thinking, ethical
+                  innovation, and designing with communities in mind. It reminded me that the impact of
+                  engineering is not defined solely by what we build, but also by who we build it for and the
+                  challenges we choose to address.
+                </p>
+
+                <div className="mt-6 space-y-4">
+                  <a
+                    href="https://lnkd.in/gJbtF6X8"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 px-4 py-2 bg-primary text-primary-foreground rounded-lg hover:bg-primary/90 transition-colors"
+                  >
+                    <ExternalLink className="h-5 w-5" />
+                    <span>View Conference Research Poster</span>
+                  </a>
+
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <ClickableImage
+                      src={gcspRomePoster.url}
+                      alt="Kenisha beside her conference poster, Code & Creativity: Engineering Technology for the Joy of Living"
+                      className="w-full aspect-[3/4] object-cover object-top rounded-lg shadow-lg"
+                    />
+                    <ClickableImage
+                      src={gcspRomePosterFull.url}
+                      alt="Kenisha standing next to her GCSP Annual Conference poster board in Rome"
+                      className="w-full aspect-[3/4] object-cover object-top rounded-lg shadow-lg"
+                    />
+                    <ClickableImage
+                      src={gcspRomeSession.url}
+                      alt="Session slide: AI and the Grand Challenges Scholars Program — Embracing the Singularity, GCSP Annual Meeting 2026, Roma, Italy"
+                      className="w-full aspect-[3/4] object-cover object-top rounded-lg shadow-lg"
+                    />
+                    <ClickableImage
+                      src={gcspRomeGroup.url}
+                      alt="Group of GCSP scholars taking a selfie above the rooftops of Rome"
+                      className="w-full aspect-[3/4] object-cover object-center rounded-lg shadow-lg"
                     />
                   </div>
                 </div>
