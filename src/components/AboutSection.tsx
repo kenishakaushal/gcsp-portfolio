@@ -5,6 +5,10 @@ import myPicture from "@/assets/my_picture.jpg";
 import studentLeader from "@/assets/studentleader.jpeg";
 import storySlam1 from "@/assets/GCSP_StorySlam.jpeg";
 import storySlam2 from "@/assets/GCSP_StorySlam2.jpeg";
+import gcspHeadshot2026 from "@/assets/gcsp_headshot_2026.jpg.asset.json";
+import gcspGoudaNight2026 from "@/assets/gcsp_gouda_night_2026.jpg.asset.json";
+import gcspTabling2026 from "@/assets/gcsp_tabling_2026.jpg.asset.json";
+import gcspEventPresenting2026 from "@/assets/gcsp_event_presenting_2026.jpg.asset.json";
 
 export function AboutSection() {
   return (
@@ -141,6 +145,75 @@ export function AboutSection() {
                     src={studentLeader} 
                     alt="GCSP Student Leader Journey Infographic" 
                     className="w-full rounded-lg shadow-lg"
+                  />
+                </div>
+              </CardContent>
+            </Card>
+
+            {/* Student Leader Card - Fall 2026 */}
+            <Card className="border-2 border-[hsl(var(--primary)/0.2)] hover:border-[hsl(var(--primary)/0.4)] transition-all duration-300 hover:shadow-lg">
+              <CardHeader>
+                <div className="flex items-start gap-4">
+                  <div className="p-3 rounded-lg bg-[hsl(var(--primary)/0.1)]">
+                    <Award className="h-6 w-6 text-[hsl(var(--primary))]" />
+                  </div>
+                  <div className="flex-1">
+                    <CardTitle className="text-2xl mb-2">
+                      Student Leader – Grand Challenges Scholars Program
+                    </CardTitle>
+                    <CardDescription className="text-base">
+                      Fall 2026
+                    </CardDescription>
+                  </div>
+                </div>
+              </CardHeader>
+              <CardContent className="space-y-4">
+                <p className="text-foreground leading-relaxed">
+                  After first serving as a GCSP Student Leader in Spring 2025 and returning to the role in
+                  Fall 2026, I had the opportunity not only to give back to the GCSP community at Arizona
+                  State University, but also to reflect on my own growth throughout my undergraduate journey.
+                </p>
+
+                <p className="text-foreground leading-relaxed">
+                  Looking back at the sophomore who first stepped into this position and comparing that
+                  experience to who I am today as a senior, I recognize how much I have grown, both personally
+                  and professionally. Returning to this role gave me a new perspective on leadership, community
+                  engagement, and the importance of creating meaningful experiences for other students. It was
+                  a reminder of how much can change in just a few semesters and how rewarding it is to
+                  contribute to a community that has also played a role in my own development.
+                </p>
+
+                <p className="text-foreground leading-relaxed">
+                  Throughout the semester, I had the opportunity to participate in and contribute to several
+                  GCSP events, engage with prospective students during a tabling event, and connect with
+                  members of the broader ASU community who were interested in learning more about the program.
+                  I also had the opportunity to take a professional headshot at one of our GCSP events. Being a
+                  GCSP Student Leader for a second time has allowed me to experience this position from two
+                  different stages of my college journey. More than just a leadership role, it has been an
+                  opportunity to give back to a community that has been part of my growth at ASU, while helping
+                  create that same sense of community and belonging for others.
+                </p>
+
+                <div className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4">
+                  <ClickableImage
+                    src={gcspHeadshot2026.url}
+                    alt="Professional headshot taken at a GCSP event"
+                    className="w-full h-72 object-cover object-top rounded-lg shadow-lg"
+                  />
+                  <ClickableImage
+                    src={gcspTabling2026.url}
+                    alt="Kenisha tabling for the Grand Challenges Scholars Program"
+                    className="w-full h-72 object-cover object-top rounded-lg shadow-lg"
+                  />
+                  <ClickableImage
+                    src={gcspGoudaNight2026.url}
+                    alt="Kenisha at A Gouda Night of Research, a GCSP event"
+                    className="w-full h-72 object-cover object-top rounded-lg shadow-lg"
+                  />
+                  <ClickableImage
+                    src={gcspEventPresenting2026.url}
+                    alt="Kenisha presenting to students at a GCSP event"
+                    className="w-full h-72 object-cover object-top rounded-lg shadow-lg"
                   />
                 </div>
               </CardContent>
